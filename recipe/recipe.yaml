@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lazyslide-models
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/lazyslide_models-${{ version }}.tar.gz
-  sha256: 9858fb596cad11d58461f052c5c18edefafd777177cf4093569872319d2e3447
+  sha256: 9bad6a4b11e8156a07db66133fb81fe97509fd6aa24acaf9e42be6ead96ed1b7
 
 build:
   number: 0
